@@ -1,0 +1,22 @@
+Night-Config is divided into several gradle modules: the core modules, plus one module per configuration language.
+
+If you only work in memory, you only need the `core` module. However, if you want to read and write config files, you also need the module(s) corresponding to your config language: `json`, `toml`, `hocon`, `yaml`.
+
+You can use multiple language modules at the same time.
+
+Here is an example of `build.gradle` with Night-Config taken from JitPack:
+```groovy
+apply plugin: 'java'
+version: '1.0' // the version of your project
+
+repositories {
+    mavenCentral()
+    maven { url 'https://jitpack.io' }
+}
+
+dependencies {
+    compile 'com.github.TheElectronWill.Night-Config:core:3.0.4' // core module
+    compile 'com.github.TheElectronWill.Night-Config:toml:3.0.4' // TOML support
+    compile 'com.github.TheElectronWill.Night-Config:hocon:3.0.4' // HOCON support
+}
+```
