@@ -2,4 +2,8 @@
 
 **Welcome to the Night-Config wiki!** Navigate using the sidebar on the right.
 
-The pages are preceded by the version they relate to. For now, they're all for version 1.x (that is, version 1 and its compatible releases like 1.0.2 or 1.1). Version 2 and 3 will arrive soon!
+I advise you to start with:
+1. [[Modules and dependencies]]
+2. [[Configurations]].
+
+You can also test [the ready-to-use examples](https://github.com/TheElectronWill/Night-Config/tree/master/examples/src/main/java).
