@@ -22,7 +22,7 @@ For instance, take the following json document:
 - `true` is accessible with the simple key `key.with.dots`, which is not a compound path despite having dots. We'll see later how to tell NightConfig that such a key isn't compound.
 
 ## Values
-Values can be anything... until you write them with a particular format, for instance JSON. At this moment, you have to be sure that all the values are supported by the configuration format, typically:
+Values can be anything... until you write them in a particular format, for instance JSON. At this moment, you have to be sure that all the values are supported by the configuration format, typically:
 - Standard numbers (int, long, float, etc.)
 - Strings
 - Booleans
@@ -63,7 +63,7 @@ config.load(); // Reads the file and populates the config
 ```
 
 ## Manipulating values
-In this paragraph, the examples assume that you've read the following JSON data with a FileConfig:
+In this paragraph, the examples assume that you've read the following JSON data with FileConfig:
 ```json
 {
     "a": "something",
@@ -90,7 +90,7 @@ assert subN == n; // OK: subN and n are the same
 
 Note that you don't have to specify the type of the value, because NightConfig automatically uses the type of the variable you assign the value to.
 
-OK, so we can use compound paths by separating the different parts with dots. But how to use a simple key that contains dots? The answer is simple: bypass the path parsing with a `List<String>`.
+OK, so we can use compound paths by separating the different parts with dots. But how to use a simple key that contains dots? The answer is simple: bypass path parsing with a list.
 ```java
 boolean value = config.get(Arrays.of("key.with.dots"));
 ```
