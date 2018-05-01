@@ -79,6 +79,9 @@ UnmodifiableConfig defines the `get` and `getOptional` methods that allow you to
 
 ```java
 String str = config.get("a");
+Optional<String> strOptional = config.getOptional("a"); // Optional of "something"
+Optional<String> notFound = config.getOptional("don't exist"); // Empty optional
+
 Config sub = config.get("b"); // sub configuration
 int subN = sub.get("c");
 int n = config.get("b.c"); // compound path
