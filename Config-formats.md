@@ -31,7 +31,7 @@ Config inMemoryConfig = inMemoryFormat.createConfig();
 ```
 Note: `InMemoryFormat.defaultInstance().createConfig()` is equivalent to `Config.inMemory()`.
 
-## Value type check
+## Enforcing value types
 By default, NightConfig let you put any value in your configurations. Sometimes it can be useful to enforce that a `Config` contains only supported values. This can be done by wrapping the configuration with `checked()`:
 ```java
 Config unchecked = Config.inMemory(); // supports primitive types, strings, collections and configs
