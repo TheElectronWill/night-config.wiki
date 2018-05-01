@@ -6,7 +6,7 @@ If you only work in memory, you only need the `core` module. However, if you wan
 You can use multiple language modules at the same time.
 
 # Gradle example
-Here is an example of `build.gradle` with Night-Config taken from JitPack:
+Here is an example of `build.gradle` with Night-Config downloaded from JitPack:
 ```groovy
 apply plugin: 'java'
 version: '1.0' // the version of your project
