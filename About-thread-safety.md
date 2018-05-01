@@ -6,6 +6,6 @@
 
 - The thread-safety of configurations created with `Config.wrap(Map<String, Object>, ConfigFormat)` entirely depends on the given map. If it's a `ConcurrentHashMap` then the configuration is thread-safe.
 
-- `ObjectBinder` and `ObjectConverter` is thread-safe.
+- `ObjectBinder` and `ObjectConverter` are thread-safe.
 
 - The configurations created by `ObjectBinder` are thread-safe only if the bound object is safe.
