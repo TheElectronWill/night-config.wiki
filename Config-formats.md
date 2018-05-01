@@ -44,7 +44,7 @@ checked.set("b", BigInteger.ONE); // error: unsupported type
 # The NightConfig formats
 
 ## In Memory
-|                                  | Supported types | Comments | Can create parsers and writers |
+|                                  | Supported types | Support comments | Can create parsers and writers |
 |----------------------------------|-----------------|----------|--------------------------------|
 | `InMemoryFormat.defaultInstance()` | standard:<br/><ul><li>Primitive types</li><li>Strings</li><li>java.util.Collection</li><li>com.electronwill.core.Config</li></ul>    | No | No |
 | `InMemoryFormat.withUniversalSupport()` | all | No | No |
@@ -54,7 +54,7 @@ checked.set("b", BigInteger.ONE); // error: unsupported type
 | `InMemoryCommentedFormat.withSupport(Predicate)` | defined by the predicate | Yes | No |
 
 ## Files
-|                                  | Supported types | Comments | Can create parsers and writers | Notes |
+|                                  | Supported types | Support comments | Can create parsers and writers | Notes |
 |----------------------------------|-----------------|----------|--------------------------------|-------|
 | `JsonFormat.minimalInstance()` | standard | No | Yes | Creates minimal json writers that write no spaces nor newlines |
 | `JsonFormat.fancyInstance()` | standard | No | Yes | Creates fancy, configurable json writers |
