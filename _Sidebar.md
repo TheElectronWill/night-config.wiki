@@ -11,7 +11,7 @@
 # NightConfig powerful features
 * [[The amazing ConfigSpec]]
 * [[Converting values]]
-* [[About concurrency]]
+* [[About thread-safety]]
 
 # Old version 1.x
 * [[1.x Basics]]
