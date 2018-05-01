@@ -5,12 +5,12 @@
 
 # Reading & Saving
 - [[Config files]]
-- [[Object serialization]]
 - [[Autoreload and Autosave]]
-
-# NightConfig powerful features
-- [[ConfigSpec: checking and fixing configurations]]
+- [[Object serialization]]
 - [[Object binding]]
+
+# Misc
+- [[ConfigSpec: checking and fixing configurations]]
 - [[Converting values]]
 - [[About thread-safety]]
 
