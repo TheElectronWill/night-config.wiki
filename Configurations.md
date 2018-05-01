@@ -80,7 +80,7 @@ UnmodifiableConfig defines the `get` and `getOptional` methods that allow you to
 ```java
 String str = config.get("a");
 Optional<String> strOptional = config.getOptional("a"); // Optional of "something"
-Optional<String> notFound = config.getOptional("don't exist"); // Empty optional
+Optional<String> notFound = config.getOptional("I'm not in the config"); // Empty optional
 
 Config sub = config.get("b"); // sub configuration
 int subN = sub.get("c");
@@ -100,3 +100,21 @@ We could have used a list instead of `b.c`:
 ```java
 int n = config.get(Arrays.of("b", "c"));
 ```
+
+### Set
+Use `Config.set` to replace existing values and to add new ones.
+```java
+config.set("a", "new value");
+config.set("new key", "new value");
+config.set(Arrays.of("key.with.dots"), 12345);
+```
+
+### Add and remove
+Use `Config.add` to add new values without overwriting existing ones, and `Config.remove` to remove existing values.
+```java
+config.add("a new key", "a new value"); // ok
+config.add("a", "new value for existing key a"); // won't modify the value of a
+
+config.remove("a");
+```
+As always, you can use `List` paths instead of `String` paths.
