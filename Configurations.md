@@ -93,7 +93,7 @@ boolean value = config.get(Arrays.of("key.with.dots"));
 ```
 Each element of the list is a key. In our example, we create a list with only one element to access our simple value.
 
-We could have done this with b.c as well:
+We could have used a list instead of `b.c`:
 ```java
 int n = config.get(Arrays.of("b", "c"));
 ```
