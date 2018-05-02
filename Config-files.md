@@ -48,9 +48,9 @@ Config c = jsonParser.parse("{\"key\":\"value\", \"key2\":123}");
 Use the overloaded method `parse(input, destination, parsingMode)` to put the parsed data into an existing configuration.
 
 The `parsingMode` parameter defines how the existing Config will be modified.
-- ParsingMode.REPLACE erases the config and replaces all its content
-- ParsingMode.MERGE puts all the parsed values into the config, but keeps the existing values that aren't present in the newly read data
-- ParsingMode.ADD adds the values that aren't already in the config, and doesn't overwrite any existing data
+- **ParsingMode.REPLACE** erases the config and replaces all its content
+- **ParsingMode.MERGE** puts all the parsed values into the config, but keeps the existing values that aren't present in the newly read data
+- **ParsingMode.ADD** adds the values that aren't already in the config, and doesn't overwrite any existing data
 
 ```java
 ConfigFormat<?,?,?> jsonFormat = JsonFormat.fancyInstance();
