@@ -30,3 +30,6 @@ config.save();
 // When you don't need the configuration anymore:
 config.close();
 ```
+
+## Need more features?
+See [[FileConfigBuilder]]
