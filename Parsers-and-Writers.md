@@ -1,4 +1,3 @@
-# Parsers & Writers
 A FileConfig is linked to one and only one configuration file. If you want more freedom, you can use `ConfigParser`s and `ConfigWriter`s to parse/write any configuration from/to any file.
 
 ## ConfigParser
