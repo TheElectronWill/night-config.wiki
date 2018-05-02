@@ -1,4 +1,4 @@
-The simplest way to get a FileConfig is to use `FileConfig.of(input)`. But it's not really configurable. You can achieve much more with the `FileConfigBuilder`!
+The simplest way to get a FileConfig is to use `FileConfig.of(input)`, but it's not really configurable. You can achieve much more with the `FileConfigBuilder`!
 
 ## Using FileConfigBuilder
 Create a new `FileConfigBuilder`, configure it as you see fit and `build()` your `FileConfig`!
