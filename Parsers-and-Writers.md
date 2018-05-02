@@ -1,38 +1,4 @@
-# FileConfig Basics
-NightConfig offers you the powerful class `FileConfig` that represents one configuration file.
-
-## Initialization
-The easiest way to get an instance of `FileConfig` is to use the static method `FileConfig.of(file)`:
-```java
-File configFile = new File("path/to/config.json");
-FileConfig config = FileConfig.of(configFile);
-
-// Shortcut:
-FileConfig config = FileConfig.of("path/to/config.json");
-```
-
-## Reading
-For now, your FileConfig is empty. To read the file, simply call `load()`:
-```java
-// Reads the config file into the FileConfig object
-// By default, this replaces the content of the configuration
-config.load(); 
-```
-You can also use `load()` to **re**load the configuration later.
-
-## Writing
-You can request your configuration to be written with `save()`. By default, it only **requests** the writing, which is done in the background. Therefore, the `save()` method doesn't block.
-
-To ensure that no data is lost, you should `close()` the FileConfig before stopping your program. This ensures that all writing operations have completed, and release the resources associated with the configuration (in particular, it closes the file).
-```java
-// Saves in the background, returns immediately without blocking (by default - this can be changed):
-config.save();
-
-// When you don't need the configuration anymore:
-config.close();
-```
-
- # Parsers & Writers
+# Parsers & Writers
 A FileConfig is linked to one and only one configuration file. If you want more freedom, you can use `ConfigParser`s and `ConfigWriter`s to parse/write any configuration from/to any file.
 
 ## ConfigParser
