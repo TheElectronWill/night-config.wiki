@@ -1,4 +1,3 @@
-# Basics
 NightConfig offers you the powerful class `FileConfig` that represents one configuration file.
 
 ## Initialization
@@ -31,5 +30,3 @@ config.save();
 // When you don't need the configuration anymore:
 config.close();
 ```
-
-# Advanced
