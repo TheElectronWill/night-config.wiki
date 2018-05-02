@@ -39,3 +39,6 @@ System.out.println("JSON config: " + json);
 ```
 
 Note: the default charset is UTF_8
+
+### Writing mode
+When writing to a File, you can choose the `writingMode` between **REPLACE**, which overwrites the file, and **APPEND**, which appends the data to the end of the file.
