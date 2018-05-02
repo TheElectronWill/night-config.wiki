@@ -1,0 +1,24 @@
+The simplest way to get a FileConfig is to use `FileConfig.of(input)`. But it's not really configurable. You can achieve much more with the `FileConfigBuilder`!
+
+## Using FileConfigBuilder
+Create a new `FileConfigBuilder`, configure it as you see fit and `build()` your `FileConfig`!
+Example:
+```java
+FileConfigBuilder builder = new FileConfigBuilder();
+FileConfig = builder.defaultResource("/path/in/jar/to/default_config.json").sync().build();
+```
+
+## Available settings
+| Builder method | Description | Default |
+|----------------|-------------|---------|
+| charset        | Sets the charset used to read and write the file | UTF-8 |
+| writingMode    | Sets the `WritingMode` used when saving the config | REPLACE |
+| parsingMode    | Sets the `ParsingMode` used to read and write the file | REPLACE |
+| onFileNotFound | Defines what to do when the file doesn't exist | CREATE_EMPTY |
+| defaultResource| When the file doesn't exist, copy the given resource (in the application's jar) to it | Not set |
+| defaultData(file) | When the file doesn't exist, copy the given file to it | Not set |
+| defaultData(url)| When the file doesn't exist, copy the given distant resource to it | Not set |
+| sync           | Enables synchronous write: `save()` will block until the data is written to the file | Disabled |
+| autosave       | Enables automatic saving: `save()` will be called after each modification | Disabled |
+| autoreload     | Enables automatic reloading: `load()` will be called after each (external) modification of the file | Disabled |
+| concurrent     | Makes the `FileConfig` thread-safe | Not set |
