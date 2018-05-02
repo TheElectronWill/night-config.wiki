@@ -63,7 +63,7 @@ jsonParser.parse("{\"key\":\"value\", \"key2\":123}", c, ParsingMode.REPLACE);
 Get a `ConfigParser` from a `ConfigFormat` and use the `write(config, output)` method to create a new configuration with the read data. The output can be a Writer, an OutputStream, a File or an URL.
 
 To produce a String, use `writeToString(config)`.
-```
+```java
 ConfigFormat<?,?,?> jsonFormat = JsonFormat.fancyInstance();
 ConfigWriter<?> jsonWriter = jsonFormat.createWriter();
 Config c = Config.inMemory();
