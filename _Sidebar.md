@@ -4,7 +4,8 @@
 - [[Config formats]]
 
 # Reading & Saving
-- [[Config files]]
+- [[FileConfig]]
+- [[Parsers and Writers]]
 - [[Autoreload and Autosave]]
 - [[Object serialization]]
 - [[Object binding]]
