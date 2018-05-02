@@ -13,6 +13,7 @@
 # Misc
 - [[ConfigSpec: checking and fixing configurations]]
 - [[Converting values]]
+- [[Comments in configurations]]
 - [[About thread-safety]]
 
 # Old version 1.x
