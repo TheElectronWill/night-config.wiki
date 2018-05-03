@@ -35,3 +35,6 @@ CorrectionListener listener = (action, path, incorrectValue, correctedValue) -> 
 };
 int numberOfCorrections = correct(config, listener);
 ```
+
+## Try the example!
+-> [ConfigSpecExample.java](https://github.com/TheElectronWill/Night-Config/blob/master/examples/src/main/java/ConfigSpecExample.java)
