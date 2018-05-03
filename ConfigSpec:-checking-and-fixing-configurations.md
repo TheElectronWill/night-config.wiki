@@ -15,10 +15,6 @@ spec.defineInRange("number", 0, -1, 1);
 
 // defines an entry "letter" that must be either 'a', 'b' or 'c'; default 'a'
 spec.defineInList("letter", 'a', Arrays.asList('a', 'b', 'c'));
-
-// You can also use defineOfClass with an enum:
-// This defines an entry "letter" that must be Letter.A, Letter.B or Letter.C, default A
-spec.defineOfClass("letter", Letter.A, Letter.class);
 ```
 You can also use list paths and provide a custom value checker. Please read [the documentation](https://jitpack.io/com/github/TheElectronWill/Night-Config/core/v3.0/javadoc/index.html) for a full list of methods.
 
