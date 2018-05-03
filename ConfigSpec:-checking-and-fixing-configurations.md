@@ -31,3 +31,11 @@ boolean correct = spec.isCorrect(config);
 // Corrects the configuration by using the default values where necessary:
 spec.correct(config);
 ```
+If you want to, for instance, print the corrections made by the spec, use `correct(config, listener)`:
+```java
+CorrectionListener listener = (action, path, incorrectValue, correctedValue) -> {
+    String pathString = String.join(",", path);
+    System.out.println("Corrected " + pathString + ": was " + incorrectValue + ", is now " + correctedValue);
+};
+int numberOfCorrections = correct(config, listener);
+```
