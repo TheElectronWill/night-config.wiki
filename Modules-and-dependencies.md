@@ -18,7 +18,7 @@ repositories {
 
 dependencies {
     compile 'com.github.TheElectronWill.Night-Config:core:3.0.4' // core module
-    compile 'com.github.TheElectronWill.Night-Config:toml:3.0.4' // TOML support
+    compile 'com.github.TheElectronWill.Night-Config:json:3.0.4' // JSON support
     compile 'com.github.TheElectronWill.Night-Config:hocon:3.0.4' // HOCON support
 }
 ```
