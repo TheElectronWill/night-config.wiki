@@ -1,0 +1,1 @@
+`ObjectBinder` creates configurations that are bound to Java objects. The configuration's elements have the same name and value as the object's fields. Updating the object modifies the configuration and vice-versa.
