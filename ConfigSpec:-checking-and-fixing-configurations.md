@@ -10,8 +10,11 @@ ConfigSpec spec = new ConfigSpec();
 // defines an entry "key" of type String with a default value
 spec.define("key", "defaultValue");
 
-// defines an integer in range [min;max], default dv
-spec.defineInRange("number", dv, min, max);
+// defines an integer in range [min;max], default 0
+spec.defineInRange("number", 0, min, max);
+
+// defines an double in range [min;max], default 0.0
+spec.defineInRange("number", 0.0, min, max);
 
 // defines an entry "letter" that must be either 'a', 'b' or 'c'; default 'a'
 spec.defineInList("letter", 'a', Arrays.asList('a', 'b', 'c'));
