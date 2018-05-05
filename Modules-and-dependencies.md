@@ -41,3 +41,6 @@ And the language module(s) you need, for instance `json`:
     <version>3.0.4</version>
 </dependency>
 ```
+
+# Using the last commit
+You can use the latest, unreleased version of NightConfig by setting `master-SNAPSHOT` as the version number.
