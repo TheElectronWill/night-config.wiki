@@ -17,9 +17,9 @@ repositories {
 }
 
 dependencies {
-    compile 'com.github.TheElectronWill.Night-Config:core:3.0.4' // core module
-    compile 'com.github.TheElectronWill.Night-Config:json:3.0.4' // JSON support
-    compile 'com.github.TheElectronWill.Night-Config:hocon:3.0.4' // HOCON support
+    compile 'com.github.TheElectronWill.Night-Config:core:3.1.0' // core module
+    compile 'com.github.TheElectronWill.Night-Config:json:3.1.0' // JSON support
+    compile 'com.github.TheElectronWill.Night-Config:hocon:3.1.0' // HOCON support
 }
 ```
 
@@ -38,7 +38,7 @@ And the language module(s) you need, for instance `json`:
 <dependency>
     <groupId>com.github.TheElectronWill.Night-Config</groupId>
     <artifactId>json</artifactId>
-    <version>3.0.4</version>
+    <version>3.1.0</version>
 </dependency>
 ```
 
