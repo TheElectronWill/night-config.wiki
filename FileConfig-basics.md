@@ -1,5 +1,10 @@
 NightConfig offers you the powerful class `FileConfig` that represents one configuration file.
 
+## Modules
+Before using FileConfig, please check that you've declared all the dependencies you need.
+
+-> [[Modules and dependencies]]
+
 ## Initialization
 The easiest way to get an instance of `FileConfig` is to use the static method `FileConfig.of(file)`:
 ```java
