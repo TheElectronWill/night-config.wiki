@@ -25,7 +25,7 @@ dependencies {
 </dependency>
 ```
 
-## Mill
+## [Mill](https://github.com/lihaoyi/mill/blob/master/readme.md)
 ```scala
 object yourModule extends ScalaModule {
   def ivyDeps = Agg(ivy"com.electronwill.night-config:toml:3.3.0")
