@@ -60,4 +60,4 @@ checked.set("b", BigInteger.ONE); // error: unsupported type
 | `TomlFormat.instance()` | standard + java.time.Temporal (and subclasses such as LocalDateTime) | Yes | Yes | |
 | `HoconFormat.instance()` | standard | Yes | Yes | |
 | `YamlFormat.defaultInstance()` | <br/><ul><li>Primitive types</li><li>Strings</li><li>Set</li><li>List</li><li>Config</li><li>java.util.Date</li><li>java.sql.Date</li><li>java.sql.Timestamp</li></ul> | Yes | Yes | |
-| `YamlFormat.configuredInstance(Yaml)` | same as `YamlFormat.defaultInstance` | Yes | Yes | A YamlFormat with a special instance of `org.yaml.snakeyaml.Yaml` for additional settings |
+| `YamlFormat.configuredInstance(Yaml)` | same as defaultInstance | Yes | Yes | A YamlFormat with a special instance of `org.yaml.snakeyaml.Yaml` for additional settings |
