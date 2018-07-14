@@ -6,7 +6,7 @@ In the previous versions of NightConfig, each configuration had a function to te
 # ConfigFormat
 ConfigFormat, formally defined as `ConfigFormat<C extends Config>`, represents a configuration format like JSON, TOML, etc.
 
-C defines the type of configuration that this format can create. Any configuration can be populated and written by any format, with only one condition: the configuration's values must be compatible with this format (see below).
+The generic parameter C defines the type of configuration that this format can create. Any configuration can be populated and written by any format, with only one condition: the configuration's values must be compatible with this format (see below).
 
 ## Format characteristics
 Each format can support different value types, for instance TOML supports `DateTime` and JSON doesn't. The method `ConfigFormat.supportsType(Class<?>)` checks if a given type of value is supported by the format.
@@ -41,23 +41,27 @@ checked.set("b", BigInteger.ONE); // error: unsupported type
 # The NightConfig formats
 
 ## In Memory
-|                                  | Supported types | Supports comments | Can create parsers and writers |
-|----------------------------------|-----------------|----------|--------------------------------|
-| `InMemoryFormat.defaultInstance()` | standard:<br/><ul><li>Primitive types</li><li>Strings</li><li>java.util.Collection</li><li>com.electronwill.core.Config</li></ul>    | No | No |
-| `InMemoryFormat.withUniversalSupport()` | all | No | No |
-| `InMemoryFormat.withSupport(Predicate)` | defined by the predicate | No | No |
-| `InMemoryCommentedFormat.defaultInstance()` | standard | Yes | No |
-| `InMemoryCommentedFormat.withUniversalSupport()` | all | Yes | No |
-| `InMemoryCommentedFormat.withSupport(Predicate)` | defined by the predicate | Yes | No |
+These formats cannot create parsers nor writers.
+
+|                                  | Supported types | Supports comments |
+|----------------------------------|-----------------|-------------------|
+| `InMemoryFormat.defaultInstance()` | standard:<br/><ul><li>Primitive types</li><li>Strings</li><li>java.util.Collection</li><li>com.electronwill.core.Config</li></ul>    | No |
+| `InMemoryFormat.withUniversalSupport()` | all | No |
+| `InMemoryFormat.withSupport(Predicate)` | defined by the predicate | No |
+| `InMemoryCommentedFormat.defaultInstance()` | standard | Yes |
+| `InMemoryCommentedFormat.withUniversalSupport()` | all | Yes |
+| `InMemoryCommentedFormat.withSupport(Predicate)` | defined by the predicate | Yes |
 
 ## Files
-|                                  | Supported types | Supports comments | Can create parsers and writers | Notes |
-|----------------------------------|-----------------|----------|--------------------------------|-------|
-| `JsonFormat.minimalInstance()` | standard | No | Yes | Creates minimal json writers that write no spaces nor newlines |
-| `JsonFormat.fancyInstance()` | standard | No | Yes | Creates fancy, configurable json writers |
-| `JsonFormat.emptyTolerantInstance()` | standard | No | Yes | Fancy json writer that supports empty input data |
-| `JsonFormat.minimalEmptyTolerantInstance()` | standard | No | Yes | Minimal json writer that supports empty input data |
-| `TomlFormat.instance()` | standard + java.time.Temporal (and subclasses such as LocalDateTime) | Yes | Yes | |
-| `HoconFormat.instance()` | standard | Yes | Yes | |
-| `YamlFormat.defaultInstance()` | <br/><ul><li>Primitive types</li><li>Strings</li><li>Set</li><li>List</li><li>Config</li><li>java.util.Date</li><li>java.sql.Date</li><li>java.sql.Timestamp</li></ul> | Yes | Yes | |
-| `YamlFormat.configuredInstance(Yaml)` | same as defaultInstance | Yes | Yes | A YamlFormat with a special instance of `org.yaml.snakeyaml.Yaml` for additional settings |
+These formats can create parsers and writers.
+
+|                                  | Supported types | Supports comments | Notes |
+|----------------------------------|-----------------|-------------------|-------|
+| `JsonFormat.minimalInstance()` | standard | No | Creates minimal json writers that write no spaces nor newlines |
+| `JsonFormat.fancyInstance()` | standard | No | Creates fancy, configurable json writers |
+| `JsonFormat.emptyTolerantInstance()` | standard | No | Fancy json writer that supports empty input data |
+| `JsonFormat.minimalEmptyTolerantInstance()` | standard | No | Minimal json writer that supports empty input data |
+| `TomlFormat.instance()` | standard + java.time.Temporal (and subclasses such as LocalDateTime) | Yes | |
+| `HoconFormat.instance()` | standard | Yes | |
+| `YamlFormat.defaultInstance()` | <br/><ul><li>Primitive types</li><li>Strings</li><li>Set</li><li>List</li><li>Config</li><li>java.util.Date</li><li>java.sql.Date</li><li>java.sql.Timestamp</li></ul> | Yes | |
+| `YamlFormat.configuredInstance(Yaml)` | same as defaultInstance | Yes | A YamlFormat with a special instance of `org.yaml.snakeyaml.Yaml` for additional settings |
