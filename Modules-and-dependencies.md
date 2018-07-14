@@ -12,7 +12,7 @@ repositories {
 
 // And the language module(s) you need, for instance toml:
 dependencies {
-    compile 'com.electronwill.night-config:toml:3.3.0' // TOML support, automatically implies 'core'
+    compile 'com.electronwill.night-config:toml:3.3.0'
 }
 ```
 
