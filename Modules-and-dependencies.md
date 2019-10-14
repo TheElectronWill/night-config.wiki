@@ -13,7 +13,7 @@ repositories {
 }
 
 dependencies {
-    compile 'com.electronwill.night-config:toml:3.4.0'
+    compile 'com.electronwill.night-config:toml:3.6.0'
 }
 ```
 
@@ -22,14 +22,14 @@ dependencies {
 <dependency>
     <groupId>com.electronwill.night-config</groupId>
     <artifactId>toml</artifactId>
-    <version>3.4.0</version>
+    <version>3.6.0</version>
 </dependency>
 ```
 
 ## [Mill](https://github.com/lihaoyi/mill/blob/master/readme.md)
 ```scala
 object yourModule extends ScalaModule {
-  def ivyDeps = Agg(ivy"com.electronwill.night-config:toml:3.4.0")
+  def ivyDeps = Agg(ivy"com.electronwill.night-config:toml:3.6.0")
 }
 ```
 
@@ -46,8 +46,8 @@ repositories {
 }
 
 dependencies {
-    compile 'com.electronwill.night-config:toml_android:3.4.1'
-    compile 'com.electronwill.night-config:json_android:3.4.1'
+    compile 'com.electronwill.night-config:toml_android:3.6.0'
+    compile 'com.electronwill.night-config:json_android:3.6.0'
 }
 ```
 
