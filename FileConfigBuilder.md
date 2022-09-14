@@ -4,7 +4,7 @@ The simplest way to get a FileConfig is to use `FileConfig.of(input)`, but it's 
 Create a new `FileConfigBuilder`, configure it as you see fit and `build()` your `FileConfig`!
 Example:
 ```java
-FileConfigBuilder builder = new FileConfigBuilder();
+FileConfigBuilder builder = FileConfig.builder("path/to/config.json");
 FileConfig = builder.defaultResource("/path/in/jar/to/default_config.json").sync().build();
 ```
 
