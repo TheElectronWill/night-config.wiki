@@ -22,3 +22,9 @@ FileConfig = builder.defaultResource("/path/in/jar/to/default_config.json").sync
 | autosave       | Enables automatic saving: `save()` will be called after each modification | Disabled |
 | autoreload     | Enables automatic reloading: `load()` will be called after each (external) modification of the file | Disabled |
 | concurrent     | Makes the `FileConfig` thread-safe | Not set |
+
+## Beware of resource paths
+
+**With `defaultResource`, you should always use absolute paths** (like in the example above) to prevent issues such as #128.
+
+If you want to use a relative path, call `getResource` on your `ClassLoader` and use `defaultData` or `onFileNotFound`.
