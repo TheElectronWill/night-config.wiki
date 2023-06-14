@@ -25,6 +25,6 @@ FileConfig = builder.defaultResource("/path/in/jar/to/default_config.json").sync
 
 ## Beware of resource paths
 
-**With `defaultResource`, you should always use absolute paths** (like in the example above) to prevent issues such as #128.
+⚠️ **With `defaultResource`, you should always use absolute paths** (like in the example above) to prevent issues such as [#128](https://github.com/TheElectronWill/night-config/issues/128).
 
 If you want to use a relative path, call `getResource` on your `ClassLoader` and use `defaultData` or `onFileNotFound`.
