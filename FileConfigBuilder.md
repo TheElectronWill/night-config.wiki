@@ -4,8 +4,14 @@ The simplest way to get a FileConfig is to use `FileConfig.of(input)`, but it's 
 Create a new `FileConfigBuilder`, configure it as you see fit and `build()` your `FileConfig`!
 Example:
 ```java
-FileConfigBuilder builder = FileConfig.builder("path/to/config.json");
-FileConfig = builder.defaultResource("/path/in/jar/to/default_config.json").sync().build();
+FileConfigBuilder builder = FileConfig
+    .builder("path/to/config.json")
+    .defaultResource("/path/in/jar/to/default_config.json")
+    .sync();
+FileConfig config = builder.build();
+
+// Your config is now ready to use! For instance, you can load its contents as usual:
+config.load();
 ```
 
 ## Available settings
