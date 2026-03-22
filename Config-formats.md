@@ -63,5 +63,7 @@ These formats can create parsers and writers.
 | `JsonFormat.minimalEmptyTolerantInstance()` | standard | No | Minimal json writer that supports empty input data |
 | `TomlFormat.instance()` | standard + java.time.Temporal (and subclasses such as LocalDateTime) | Yes | |
 | `HoconFormat.instance()` | standard | Yes | |
-| `YamlFormat.defaultInstance()` | <br/><ul><li>Primitive types</li><li>Strings</li><li>Set</li><li>List</li><li>Config</li><li>java.util.Date</li><li>java.sql.Date</li><li>java.sql.Timestamp</li></ul> | Yes | |
-| `YamlFormat.configuredInstance(Yaml)` | same as defaultInstance | Yes | A YamlFormat with a special instance of `org.yaml.snakeyaml.Yaml` for additional settings |
+| `YamlFormat.defaultInstance()` | <br/><ul><li>Primitive types</li><li>Strings</li><li>Set</li><li>List</li><li>Config</li><li>java.util.Date</li><li>java.sql.Date</li><li>java.sql.Timestamp</li></ul> | No[^1] | |
+| `YamlFormat.configuredInstance(Yaml)` | same as defaultInstance | No[^1] | A YamlFormat with a special instance of `org.yaml.snakeyaml.Yaml` for additional settings |
+
+[^1]: the YAML format accepts comments, but the library that we use to parse YAML does not preserve them.
